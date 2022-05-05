@@ -18,7 +18,10 @@ Part of the aforementioned `react-routing` package, routes using this component 
 ### `AuthProtectedRoute`
 This component first checks if the session has expired by comparing the timestamp at that moment to the expiry timestamp.
 Otherwise, it will then check for authentication from Redux and if not authenticated, the user will be redirected to the `/login` route.
+
 Both clients and admins have access to the routes using this component as long as they are logged in. 
 
 ### `AdminProtectedRoute`
 This component checks the role ID of the current user. If it doesn't match the proper admin or super admin role IDs, then access to the page is not provided.
+
+Only logged-in admins and super admins have access to the routes using this component.
