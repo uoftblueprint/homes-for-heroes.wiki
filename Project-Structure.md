@@ -1,3 +1,5 @@
+# Project Structure
+
 At the highest level, the main part of our project that you may care about is found within the `src` directory. 
 
 Within `src`, the structure looks like this:
