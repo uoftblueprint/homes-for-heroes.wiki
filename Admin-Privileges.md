@@ -15,4 +15,3 @@ This table stores information of all supervised chapters. Each chapter has a spe
 ## Functionality
 The application supports adding and deleting supervisors, assigning supervisor or system admin status, chapter assignment to supervisors, listing supervisors by chapter, and creating and listing chapters. 
 
-
