@@ -4,7 +4,7 @@
 
  [Project Structure](Project-Structure)	
 
- [Further Development](Further-Development)
+ [Further Development Instructions](Further-Development-Instructions)
 
 ## Functionality
  [Admin Privileges](Admin-Privileges)	
