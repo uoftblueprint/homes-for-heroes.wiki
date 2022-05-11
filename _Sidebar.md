@@ -7,7 +7,7 @@
 ## Functionality
  [Admin Privileges](Admin-Privileges)	
 
- [External Relations API](External-Relations-API)
+ [External Relations CRM](External-Relations-CRM)
 
  [Veteran Case Notes](Veteran-Case-Notes)
 
