@@ -1,4 +1,4 @@
-## Home
+## Homes For Heroes Wiki
 Welcome to the Homes For Heroes wiki page!
 
 This project’s main goal was to improve the management of clients, admins, and the interactions between them. As a result, we developed a CRM (customer relationship management) application with features to manage various aspects of such relationships and interactions. 
