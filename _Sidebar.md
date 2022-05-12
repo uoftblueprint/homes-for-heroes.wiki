@@ -1,4 +1,6 @@
 # Homes For Heroes Wiki
+ [Home](Home)
+
 ## Technical Features
  [Routing](Routing)
 
