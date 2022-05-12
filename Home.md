@@ -1,7 +1,5 @@
 ## Homes For Heroes Wiki
-Welcome to the Homes For Heroes wiki page!
 
-***
 ### Project Overview
 This project’s main goal was to support the mission and values of Homes For Heroes and to improve the management of clients, admins, and the interactions between them. As a result, we developed a web application with features to manage various aspects of such relationships and interactions to help Homes For Heroes scale across Canada. 
 
