@@ -9,6 +9,8 @@
  [Further Development Instructions](Further-Development-Instructions)
 
 ## Functionality
+ [Veteran CRM](Veteran-CRM)
+
  [Admin Privileges](Admin-Privileges)	
 
  [External Relations CRM](External-Relations-CRM)
