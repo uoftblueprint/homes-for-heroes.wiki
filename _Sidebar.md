@@ -21,6 +21,8 @@
 
  [Form Builder](Custom-Form-Builder)
 
+ [Profile Page](Profile-Page)
+
 ## Testing
  [Unit Testing](Unit-Testing)	
 
