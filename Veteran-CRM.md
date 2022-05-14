@@ -29,3 +29,6 @@ To update a value, enter edit mode on a cell by double-clicking or pressing ente
 **WARNING**
 
 Updating the chapter of a veteran as a chapter admin will result in the veteran being sent to another chapter, and thus no longer appearing in your CRM.
+
+### Exporting Data
+To export data as a csv, click the `Export as csv` button on the right of your CRM toolbar. Keep in mind that the exported data not only includes the data that appears on your CRM, but all veterans based on your current search filters.
