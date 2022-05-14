@@ -19,3 +19,6 @@
 
 ## Testing
  [Unit Testing](Unit-Testing)	
+
+## Logging
+[Logging](Logging)
