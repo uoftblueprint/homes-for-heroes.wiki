@@ -67,7 +67,7 @@ In order to kill all of the running pm2 processes, run the command:
 npm run pm2:delete
 ```
 
-## Docker Setup
+# Docker Setup
 
 ### Building Containers
 Use docker-compose to build
