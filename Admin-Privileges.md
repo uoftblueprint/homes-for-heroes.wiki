@@ -26,7 +26,7 @@ To create a new Chapter, press the `Add Chapter` button on the admin/supervisor 
 Chapters cannot be deleted. Be purposeful with chapter creation.
 
 ### Assigning an Admin/Supervisor to a chapter
-To assign an admin/supervisor to a chapter, navigate to a chapter using the chapter selection tool, and then press the `Add New` button. You will be faced with a pop with a search. Here, you can search for a supervisor/admin and then assign to your currently selected chapter by pressing the `Assign Chapter` Button. 
+To assign an admin/supervisor to a chapter, navigate to a chapter using the chapter selection tool, and then press the `Add New` button. You will be faced with a pop with a search. Here, you can search for a supervisor/admin and then assign them to your currently selected chapter by pressing the `Assign Chapter` Button. 
 
 ### Demoting Superadmin
 To demote a superadmin, find the relevant superadmin on the right card, and click on the `Remove` button. This will demote the superadmin back to a supervisor/admin. When the superadmin returns to being a supervisor/admin, they are not assigned to a chapter by default. They must be assigned using the `Add New` button on the left card.
