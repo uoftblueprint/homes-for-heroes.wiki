@@ -9,4 +9,4 @@ In the database, there are three tables that are directly accessed and modified 
 The supported functionalities of each of the three external relations CRM are similar. For each CRM, the functionalities include creating or adding, updating, and deleting relations, querying existing relations, and downloading the queried results as a CSV file. 
 
 ## Frontend
-The frontend for the external relations share the same base component as the Veteran CRM. For information, refer to the [Veteran CRM Frontend](Veteran-CRM##Frontend)
+The frontend for the external relations share the same base component as the Veteran CRM. For information, refer to the [Veteran CRM Frontend](Veteran-CRM#Frontend)
