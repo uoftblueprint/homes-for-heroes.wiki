@@ -27,4 +27,5 @@ To delete veterans, select the veterans by clicking on the checkboxes on the lef
 To update a value, enter edit mode on a cell by double-clicking or pressing enter while selecting a cell. Enter the desired the value, and the press enter or click away to exit edit mode. Each column has a unique validation parameter such as a valid email, numeric values, a valid phone number etc. Violating this validation parameter will result in an error message and failure to update. Once the desired changes have been made, press the `Apply changes` button on the top of your CRM toolbar to persist the changes. 
 
 **WARNING**
+
 Updating the chapter of a veteran as a chapter admin will result in the veteran being sent to another chapter, and thus no longer appearing in your CRM.
