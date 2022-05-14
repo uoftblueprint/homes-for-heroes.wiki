@@ -69,10 +69,14 @@ npm run pm2:delete
 
 ## Docker Setup
 
-# Building Containers
+### Building Containers
 Use docker-compose to build
 ```
-npm run pm2:delete
+docker-compose build
 ```
-
+### Starting the containers
+Use docker-compose to start  containers after building them
+```
+docker-compose up -d
+```
 
