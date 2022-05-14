@@ -7,6 +7,8 @@
  [Project Structure](Project-Structure)	
 
  [Further Development Instructions](Further-Development-Instructions)
+ 
+ [Validator](Validator)
 
 ## Functionality
  [Veteran CRM](Veteran-CRM)
@@ -20,5 +22,5 @@
 ## Testing
  [Unit Testing](Unit-Testing)	
 
-## Logging
+## Logging and Monitoring 
 [Logging](Logging)
