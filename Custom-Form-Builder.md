@@ -14,11 +14,37 @@ Sections below documents the functionality and implementation of the form builde
 
 # Frontend
 ## Creating and Updating a Form
+The form builder has similar functionality as the Google Forms builder. 
 
+A form consists of:
+* Title
+* Visibility Level - the level(s) of veterans who can view and fill out the form - the choices are: l1, l2, l3, l4. Can choose multiple
+* Questions - can be added to or removed from the draft form
+
+A question consists of:
+* Question Type - the type of question, see table below
+* Question
+* Required - whether the veterans are required to answer the question
+* Any options or rows depending on the type of the question, see table below
+
+The following table shows the types of questions supported by the form builder.
+|   |   |   |   |   |
+|---|---|---|---|---|
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+
+The following validations are implemented in frontend and backend:
+|   |   |   |   |   |
+|---|---|---|---|---|
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+
+Only the correct input that passes these validations are stored in the backend database. 
 
 ## Form Components
-
-### Question Type
+Create forms `**PATH TODO**` and update forms `**PATH TODO**` share the same React component: `FormBuilder`  
 
 ## Publishing a Form
 
