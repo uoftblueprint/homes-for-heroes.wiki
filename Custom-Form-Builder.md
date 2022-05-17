@@ -33,15 +33,15 @@ Each question type is assigned a unique integer value for identification.
 The following table shows the types of questions supported by the form builder.
 | Type (Int) | Type | Description | Additional parameters |
 |---|---|---|---|
-| 1 | Short Answer | one sentence | None |
-| 2 | Paragraph | multiple sentences | None |
+| 1 | Short Answer | one sentence |  |
+| 2 | Paragraph | multiple sentences |  |
 | 3 | Multiple Choice | choose one from options | options - unique, non empty choices |
 | 4 | Checkboxes | choose multiple from options | options - unique, non empty choices |
 | 5 | Dropdown | select from dropdown menu | options - unique, non empty choices |
 | 7 | Multiple Choice Grid | choose one from options for each rows | options - unique, non empty choice <br> rows - unique, non empty rows |
 | 8 | Checkbox Grid | choose multiple from options for each rows | options - unique, non empty choice <br> rows - unique, non empty rows |
-| 9 | Date | choose date | None |
-| 10 | Time | choose time | None |
+| 9 | Date | choose date |  |
+| 10 | Time | choose time |  |
 
 The following validations are implemented for each question in frontend and backend:
 | Parameter | Data Type | Validation |
@@ -81,4 +81,11 @@ Forms created using the form builder are stored in `custom-forms` table of the d
 | is_final | boolean | when set to true, the form is completed and cannot be edited anymore | default is False (draft) |
 
 ## Custom Form APIs
-
+Table below summarizes all the custom form APIs and the respective database operations. 
+| Path | Method | Functionality | Request Data | Response Data |
+|---|---|---|---|---|
+| `/custom-form/get/:form_id` | GET | retrieves the corresponding entry from `custom-forms` table | param: form_id | retrieved entry |
+| `/custom-form/queryAllAdminForms` | GET | retrieves all draft (is_final = False) and completed (is_final = True) from `custom-forms` table | {draft: Array[entries], completed: Array[entries]} |
+| `/custom-form/put/:form_id` | PUT | updates the corresponding entry with the form data in `custom-forms` table | param: form_id, body: form data |   |
+| `/custom-form/createCustomForm` | POST | inserts a new entry to `custom-forms` table | body: form data | {form_id: form_id of newly inserted entry } |
+| `/custom-form/publish` | POST | updates is_final column of the corresponding entry to True | body: {form_id: form_id} |  |
