@@ -29,7 +29,7 @@ A question consists of:
 
 Each question type is assigned a unique integer value for identification. 
 The following table shows the types of questions supported by the form builder.
-| Type (Int) | | Type | Description | Additional parameters |
+| Type (Int) | Type | Description | Additional parameters |
 |---|---|---|---|
 | 1 | Short Answer | one sentence | None |
 | 2 | Paragraph | multiple sentences | None |
