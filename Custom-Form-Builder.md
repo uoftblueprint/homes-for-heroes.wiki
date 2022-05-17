@@ -13,7 +13,9 @@ view completed and draft forms
 Sections below documents the functionality and implementation of the form builder in more detail. 
 
 # Frontend
-## Creating and Updating a Form
+## Paging Routes
+
+## Form Builder Components
 The form builder has similar functionality as the Google Forms builder. 
 
 A form consists of:
@@ -50,11 +52,10 @@ The following validations are implemented for each question in frontend and back
 
 Only the correct input that passes these validations are stored in the backend database. 
 
-## Form Components
+## React Components
 Create forms `**PATH TODO**` and update forms `**PATH TODO**` share the same React component: `FormBuilder`  
 
-## Publishing a Form
-
-## Viewing a Form
-
 # Backend
+## Backend Database Table
+
+## Custom Form APIs
