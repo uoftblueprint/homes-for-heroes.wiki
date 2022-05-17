@@ -1,4 +1,6 @@
-Routing is what allows us to display different components at the different URLs. The routing is mainly implemented using the `react-router` package along with a few extra components to handle authentication for the routes.
+In the frontend, routing is what allows us to display different components at specific URLs. Routing in this case is mainly implemented using the `react-router` package along with a few extra components to handle authentication for the routes.
+
+In the backend, routing is what allows us to make requests at specific request URLs and allows us to access controller functions which in turn allow us to access the backend.
 
 # Frontend
 ## `App.jsx`
