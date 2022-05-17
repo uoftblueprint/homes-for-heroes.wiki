@@ -28,3 +28,26 @@ If a route accepts user input, by adding validation, user input can be validated
 <br>`const validationSchema = require(VALIDAION_SCHEMA_PATH);`<br>
 `const validationErrorHandler = require('../middleware/validation-error-handler');`
 Then, specify the specific validation schema in the route. See `README.md` in the validators directory for more instructions. 
+
+## Frontend Development
+
+To further develop this application, consider the following when adding more components:
+
+#### General guidelines:
+
+* For components that may not be specific to certain users/roles, then they can go in the `components` directory rather than `pages`, and the opposite is also true for components that _are_ specific to certain users/roles.
+
+* Currently, all our React components are written as functional components rather than class components.
+
+* We have heavily use the [MUI component library](https://mui.com/) for each of our components.
+
+* If you want to be able to retrieve the current user's id, add the following lines to your code:
+  * `import { selectUser } from '../../../redux/userSlice';`
+  * `const currentUserId = useSelector(selectUser).user_id;`
+
+#### Routes
+To add a new route for a frontend component, navigate to `App.jsx`. Add your route nested in the `Switch` component, using either the regular `Route` component, the `AdminProtectedRoute`, or the `AuthProtectedRoute`, depending on what level of access you want it to have. For more information, see the documentation page on routing.
+  * If you want to create a new routing component for different restrictions that the original three mentioned before do not cover, you can do so by navigating to `/src/components/routes/`. Here, add a new file with the name 'SOMETHINGProtectedRoute.js'. For information on what specifically to put in this file, again, check out the documentation page on routing as well as the files `AdminProtectedRoute` and `AuthProtectedRoute` themselves for ideas.
+
+
+
