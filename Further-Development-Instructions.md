@@ -39,7 +39,7 @@ To further develop this application, consider the following when adding more com
 
 * Currently, all our React components are written as functional components rather than class components.
 
-* We have heavily use the [MUI component library](https://mui.com/) for each of our components.
+* We heavily make use of the great [MUI component library](https://mui.com/) for our components and designs.
 
 * If you want to be able to retrieve the current user's id, add the following lines to your code:
   * `import { selectUser } from '../../../redux/userSlice';`
