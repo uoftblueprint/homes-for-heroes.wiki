@@ -27,23 +27,26 @@ A question consists of:
 * Required - whether the veterans are required to answer the question
 * Additional parameters depending on the type of the question, see table below
 
+Each question type is assigned a unique integer value for identification. 
 The following table shows the types of questions supported by the form builder.
-| Type | Description | Additional parameters |
-|---|---|---|
-| Short Answer | one sentence | None |
-| Paragraph | multiple sentences | None |
-| Multiple Choice | choose one from options | options - unique, non empty choices |
-| Multiple Choice | choose multiple from options | options - unique, non empty choices |
-| Multiple Choice |  | options - unique, non empty choices |
-| Multiple Choice Grid | choose one from options for each rows | options - unique, non empty choice <br> rows - unique, non empty rows |
-| Time | choose time | None |
+| Type (Int) | | Type | Description | Additional parameters |
+|---|---|---|---|
+| 1 | Short Answer | one sentence | None |
+| 2 | Paragraph | multiple sentences | None |
+| 3 | Multiple Choice | choose one from options | options - unique, non empty choices |
+| 4 | Multiple Choice | choose multiple from options | options - unique, non empty choices |
+| 5 | Multiple Choice |  | options - unique, non empty choices |
+| 6 | Multiple Choice Grid | choose one from options for each rows | options - unique, non empty choice <br> rows - unique, non empty rows |
+| 8 | Time | choose time | None |
 
-The following validations are implemented in frontend and backend:
-|   |   |   |   |   |
-|---|---|---|---|---|
-|   |   |   |   |   |
-|   |   |   |   |   |
-|   |   |   |   |   |
+The following validations are implemented for each question in frontend and backend:
+| Parameter | Data Type | Validation |
+|---|---|---|
+| question | string | cannot be empty |
+| required | boolean | has to be true or false |
+| type | int | between 1 and 13 | 
+| options | array | non-empty, unique elements |
+| rows | array | non-empty, unique elements |
 
 Only the correct input that passes these validations are stored in the backend database. 
 
