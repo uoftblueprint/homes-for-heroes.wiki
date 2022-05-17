@@ -63,7 +63,22 @@ Only the correct input that passes these validations are stored in the backend d
 `OptionAdder.js`
 
 # Backend
-## Backend Database Table
+The backend of the Form Builder is relatively simple. Below is the flow of the backend.
+1. Receives the request data through the custom form API routes
+2. Runs the middleware consists of admin authorization check and data validations
+3. Inserts or updates the database table through respective controllers 
 
+## Backend Database Table
+Forms created using the form builder are stored in `custom-forms` table of the database. The actual body of the form is stored as JSON object for flexibility. 
+| Column | Data Type | Description | Notes |
+|---|---|---|---|
+| form_id | integer | auto incremented id unique to each form |  |
+| admin_id | integer | id of admin who created the form |  |
+| created_date | timestamp | created date of the form |  |
+| title | varchar(256) | the form title |  |
+| form_body | JSON | the body of the form | e.g. "{form_body: {questions: []}" |
+| curr_level | char(255) | the levels of veterans who can see and fill out the form | space-separated levels, e.g. l1 l2 l3 |
+| is_final | boolean | when set to true, the form is completed and cannot be edited anymore | default is False (draft) |
 
 ## Custom Form APIs
+
