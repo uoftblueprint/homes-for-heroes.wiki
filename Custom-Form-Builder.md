@@ -48,7 +48,7 @@ The following validations are implemented for each question in frontend and back
 |---|---|---|
 | question | string | cannot be empty |
 | required | boolean | has to be true or false |
-| type | int | between 1 and 13 | 
+| type | int | between 1 and 10 | 
 | options | array | non-empty, unique elements |
 | rows | array | non-empty, unique elements |
 
