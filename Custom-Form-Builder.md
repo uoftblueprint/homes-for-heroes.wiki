@@ -36,10 +36,12 @@ The following table shows the types of questions supported by the form builder.
 | 1 | Short Answer | one sentence | None |
 | 2 | Paragraph | multiple sentences | None |
 | 3 | Multiple Choice | choose one from options | options - unique, non empty choices |
-| 4 | Multiple Choice | choose multiple from options | options - unique, non empty choices |
-| 5 | Multiple Choice |  | options - unique, non empty choices |
-| 6 | Multiple Choice Grid | choose one from options for each rows | options - unique, non empty choice <br> rows - unique, non empty rows |
-| 8 | Time | choose time | None |
+| 4 | Checkboxes | choose multiple from options | options - unique, non empty choices |
+| 5 | Dropdown | select from dropdown menu | options - unique, non empty choices |
+| 7 | Multiple Choice Grid | choose one from options for each rows | options - unique, non empty choice <br> rows - unique, non empty rows |
+| 8 | Checkbox Grid | choose multiple from options for each rows | options - unique, non empty choice <br> rows - unique, non empty rows |
+| 9 | Date | choose date | None |
+| 10 | Time | choose time | None |
 
 The following validations are implemented for each question in frontend and backend:
 | Parameter | Data Type | Validation |
@@ -53,9 +55,15 @@ The following validations are implemented for each question in frontend and back
 Only the correct input that passes these validations are stored in the backend database. 
 
 ## React Components
-Create forms `**PATH TODO**` and update forms `**PATH TODO**` share the same React component: `FormBuilder`  
+`FormBuilder.js`
+`VisibilityCheckBox.js`
+`FormQuestion.js`
+`QuestionType.js` 
+`QuestionTypeInput.js`
+`OptionAdder.js`
 
 # Backend
 ## Backend Database Table
+
 
 ## Custom Form APIs
