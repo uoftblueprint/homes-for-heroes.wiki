@@ -35,7 +35,7 @@ To further develop this application, consider the following when adding more com
 
 #### General guidelines:
 
-* For components that may not be specific to certain users/roles, then they can go in the `components` directory rather than `pages`, and the opposite is also true for components that _are_ specific to certain users/roles.
+* For components that may not be specific to certain users/roles, they can go in the `components` directory rather than `pages`, and the opposite is also true for components that _are_ specific to certain users/roles.
 
 * Currently, all our React components are written as functional components rather than class components.
 
