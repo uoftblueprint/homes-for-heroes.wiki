@@ -25,14 +25,18 @@ A question consists of:
 * Question Type - the type of question, see table below
 * Question
 * Required - whether the veterans are required to answer the question
-* Any options or rows depending on the type of the question, see table below
+* Additional parameters depending on the type of the question, see table below
 
 The following table shows the types of questions supported by the form builder.
-|   |   |   |   |   |
-|---|---|---|---|---|
-|   |   |   |   |   |
-|   |   |   |   |   |
-|   |   |   |   |   |
+| Type | Description | Additional parameters |
+|---|---|---|
+| Short Answer | one sentence | None |
+| Paragraph | multiple sentences | None |
+| Multiple Choice | choose one from options | options - unique, non empty choices |
+| Multiple Choice | choose multiple from options | options - unique, non empty choices |
+| Multiple Choice |  | options - unique, non empty choices |
+| Multiple Choice Grid | choose one from options for each rows | options - unique, non empty choice <br> rows - unique, non empty rows |
+| Time | choose time | None |
 
 The following validations are implemented in frontend and backend:
 |   |   |   |   |   |
