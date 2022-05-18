@@ -10,14 +10,8 @@ mark forms as complete - completed forms appear on designated veterans' dashboar
 * **View forms**
 view completed and draft forms 
 
-Sections below documents the functionality and implementation of the form builder in more detail. 
-
 # Frontend
-## Paging Routes
-
 ## Form Builder Components
-The form builder has similar functionality as the Google Forms builder. 
-
 A form consists of:
 * Title
 * Visibility Level - the level(s) of veterans who can view and fill out the form - the choices are: l1, l2, l3, l4. Can choose multiple
@@ -55,18 +49,18 @@ The following validations are implemented for each question in frontend and back
 Only the correct input that passes these validations are stored in the backend database. 
 
 ## React Components
-`FormBuilder.js`
-`VisibilityCheckBox.js`
-`FormQuestion.js`
-`QuestionType.js` 
-`QuestionTypeInput.js`
-`OptionAdder.js`
+**FormBuilder.js** - `<FormBuilder/>` is the top-level React component of the form builder. The component is used in CreateForm and UpdateForm components.  
+**VisibilityCheckBox.js** - `<VisibilityCheckBox/>` is a checkbox input that manages the visibility levels of the form.  
+**FormQuestion.js** - <FormQuestion/> renders and manages the form inputs and UI for each question type.  
+**QuestionType.js** - `QuestionType.js` contains the metadata for each question type, including parameter names, Icon, and the UI.  
+**QuestionTypeInput.js**  - `<QuestionTypeInput/>` is a dropdown input that manages the question type selection for each form question.  
+**OptionAdder.js** - `<OptionAdder/>` manages adding or removing choices to applicable form questions.  
 
 # Backend
 The backend of the Form Builder is relatively simple. Below is the flow of the backend.
-1. Receives the request data through the custom form API routes
-2. Runs the middleware consists of admin authorization check and data validations
-3. Inserts or updates the database table through respective controllers 
+1. Receive the request data through the custom form API routes
+2. Run the middleware consisting of admin authorization check and data validations
+3. Insert or update the database table through respective controllers 
 
 ## Backend Database Table
 Forms created using the form builder are stored in `custom-forms` table of the database. The actual body of the form is stored as JSON object for flexibility. 
@@ -84,8 +78,8 @@ Forms created using the form builder are stored in `custom-forms` table of the d
 Table below summarizes all the custom form APIs and the respective database operations. 
 | Path | Method | Functionality | Request Data | Response Data |
 |---|---|---|---|---|
-| `/custom-form/get/:form_id` | GET | retrieves the corresponding entry from `custom-forms` table | param: form_id | retrieved entry |
-| `/custom-form/queryAllAdminForms` | GET | retrieves all draft (is_final = False) and completed (is_final = True) from `custom-forms` table | {draft: Array[entries], completed: Array[entries]} |
-| `/custom-form/put/:form_id` | PUT | updates the corresponding entry with the form data in `custom-forms` table | param: form_id, body: form data |   |
-| `/custom-form/createCustomForm` | POST | inserts a new entry to `custom-forms` table | body: form data | {form_id: form_id of newly inserted entry } |
-| `/custom-form/publish` | POST | updates is_final column of the corresponding entry to True | body: {form_id: form_id} |  |
+| `/custom-form/get/:form_id` | GET | retrieve the corresponding entry from `custom-forms` table | param: form_id | retrieved entry |
+| `/custom-form/queryAllAdminForms` | GET | retrieve all draft (is_final = False) and completed (is_final = True) forms from `custom-forms` table | {draft: Array[entries], completed: Array[entries]} |
+| `/custom-form/put/:form_id` | PUT | update the corresponding entry with the form data in `custom-forms` table | param: form_id, body: form data |   |
+| `/custom-form/createCustomForm` | POST | insert a new entry to `custom-forms` table | body: form data | {form_id: form_id of newly inserted entry } |
+| `/custom-form/publish` | POST | update is_final column of the corresponding entry to True | body: {form_id: form_id} |  |
