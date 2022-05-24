@@ -49,6 +49,31 @@ npm run dev
 
 ## Production
 
+In order to deploy this application in a production setting, you must first configure the environment variables with the correct values.
+
+Once the environment is configured, you may choose one of two deployment methods. A docker containerized deployment or a raw deployment.
+
+Instructions for each method are as follows:
+
+## Docker Deployment
+
+A docker deployment requires all of the containers within the docker-compose.yml to be built and started.
+
+### Building Containers
+Use docker-compose to build
+```
+docker-compose build
+```
+### Starting the containers
+Use docker-compose to start  containers after building them
+```
+docker-compose up -d
+```
+
+## Raw deployment (non-containerized)
+
+A raw deployment requires the building of the front-end application and the initialization of the PM2 process and cluster manager.
+
 ### Building
 Before deploying the application, the React app must be built, this can be done with the following command:
 ```
@@ -65,18 +90,5 @@ npm run pm2:start
 In order to kill all of the running pm2 processes, run the command:
 ```
 npm run pm2:delete
-```
-
-# Docker Setup
-
-### Building Containers
-Use docker-compose to build
-```
-docker-compose build
-```
-### Starting the containers
-Use docker-compose to start  containers after building them
-```
-docker-compose up -d
 ```
 
