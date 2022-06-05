@@ -15,4 +15,5 @@ The tables in the MySQL that are directly accessed by the API are `client_users`
 * The only JSON object used is for storing to-do tasks. These are simply JSON objects that have the key as the id of the list item and value as the task to be completed. For reference: `{"notes": [{"id": 0, "value": "Hello!"}]}` is the to do list for "- Hello!".
 
 ## Functionality
-Each case note can be edited and deleted after creation (save for the alert case note). To do list items can be added and deleted, but not edited. The search bar allows for searching of case note titles on the case detail page, and users on the case list page. The drop down on the case note page allows you to filter case notes by their specific category (Discovery, Recovery, Retraining, Thriving).
+- Each case note can be edited and deleted after creation (save for the alert case note). The first note in add case notes is the alert note
+- To do list items can be added and deleted, but not edited. The search bar allows for searching of case note titles on the case detail page, and users on the case list page. The drop down on the case note page allows you to filter case notes by their specific category (Discovery, Recovery, Retraining, Thriving).
