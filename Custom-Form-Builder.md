@@ -9,11 +9,12 @@ update incomplete forms under the drafts section
 mark forms as complete - completed forms appear on designated veterans' dashboards and can no longer be edited
 * **View forms**
 view completed and draft forms 
+* Title( Each form title is unique and thus please give a new name for new forms )
 
 # Frontend
 ## Form Builder Components
 A form consists of:
-* Title( Each form title is unique and thus please give new name for new forms
+* Title( Each form title is unique and thus please give a new name for new forms )
 * Visibility Level - the level(s) of veterans who can view and fill out the form - the choices are: l1, l2, l3, l4. Can choose multiple
 * Questions - can be added to or removed from the draft form
 
