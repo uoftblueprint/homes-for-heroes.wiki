@@ -13,7 +13,7 @@ view completed and draft forms
 # Frontend
 ## Form Builder Components
 A form consists of:
-* Title
+* Title( Each form title is unique and thus please give new name for new forms
 * Visibility Level - the level(s) of veterans who can view and fill out the form - the choices are: l1, l2, l3, l4. Can choose multiple
 * Questions - can be added to or removed from the draft form
 
